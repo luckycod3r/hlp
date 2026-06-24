@@ -1,0 +1,2 @@
+"""LocalBuddy backend package."""
+
